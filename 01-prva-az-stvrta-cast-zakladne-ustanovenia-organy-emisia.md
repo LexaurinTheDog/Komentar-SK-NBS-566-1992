@@ -26,6 +26,11 @@ Odsek 3 upravuje dve verejnomocenské pôsobnosti. Prvou je normotvorba: banka v
 
 Odsek 4 rieši súkromnoprávnu stránku: pri nakladaní s vlastným majetkom má banka postavenie podnikateľa. To znamená, že na jej majetkové vzťahy sa uplatnia pravidlá určené pre podnikateľov, hoci banka nie je zapísaná v obchodnom registri a jej hlavným poslaním nie je dosahovanie zisku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7SžNSS/1/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 24. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7SžNSS-1-2023.md)
+  > „V prerokúvanej veci žalovaná ako právnická osoba, ktorej osobitný zákon zveruje rozhodovanie v oblasti verejnej správy (§ 1 ods. 2 a 3 zákona NR SR č. 566/1992 Zb. o Národnej banke Slovenska), teda orgán verejnej správy podľa § 4 písm. d) SSP, konala a rozhodovala o uložení sankcie za iný správny delikt v zmysle § 144 ods. 1 zákona č. 566/ 2001 Z. z.“
+
 ### § 2
 
 **Znenie predpisu:**
@@ -267,6 +272,15 @@ Ustanovenie § 7 je najrozsiahlejším ustanovením o organizácii banky. Upravu
 **Zmluva o výkone funkcie (ods. 11).** Banka s každým členom uzatvára písomnú zmluvu, ktorej znenie vopred schvaľuje banková rada; vzťah sa primerane spravuje ustanoveniami o mandátnej zmluve (§ 566 až 576 Obchodného zákonníka).
 
 Príklad: Vláda by chcela odvolať jedného z troch ďalších členov bankovej rady preto, že verejne kritizoval vládny návrh rozpočtu. Takýto dôvod nie je ani stratou predpokladov, ani závažným pochybením; odvolanie by bolo v rozpore s § 7 ods. 9 a člen by sa mohol do dvoch mesiacov domáhať určenia jeho neplatnosti na súde, pričom do rozhodnutia by zostal vo funkcii.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/4/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 22. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-4-2021.md)
+  > „Kasačný súd poukazuje aj na uznesenie Ústavného súdu SR sp. zn PL.ÚS 14/06 z 23. septembra 2009, týkajúce sa povahy právomoci prezidenta pri vymenovaní viceguvernéra Národnej banky Slovenska na návrh vlády, s ktorým vyslovila súhlas Národná rada.“
+  >
+  > „Ústavný súd v tejto súvislosti dospel k záveru, že právomoc prezidenta vo vzťahu k posudzovaniu návrhu vlády na vymenovanie viceguvernéra Národnej banky Slovenska, s ktorým vyslovila súhlas Národná rada podľa § 7 ods. 2 zákona č. 566/1992 Zb. o Národnej banke Slovenska v znení neskorších predpisov (ďalej len ,,zákon č. 566/1992 Zb.“), nie je len notariálna, a preto prezident takýto návrh posudzuje autonómne.“
+  >
+  > „Z tohto záveru Ústavného súdu možno podľa kasačného súdu vyvodiť záver, že prezident aj pri návrhu na odvolanie verejného funkcionára skúma proces, ktorý viedol k prijatiu návrhu, a rozhoduje autonómne, či návrhu vyhovie, alebo nie, rešpektujúc čl. 2 ods. 2 Ústavy SR.“
 
 ### § 8
 
