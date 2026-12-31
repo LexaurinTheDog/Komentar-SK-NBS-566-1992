@@ -31,6 +31,8 @@ Odsek 4 rieši súkromnoprávnu stránku: pri nakladaní s vlastným majetkom m�
 - *NSS SR* [7SžNSS/1/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 24. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7SžNSS-1-2023.md)
   > „V prerokúvanej veci žalovaná ako právnická osoba, ktorej osobitný zákon zveruje rozhodovanie v oblasti verejnej správy (§ 1 ods. 2 a 3 zákona NR SR č. 566/1992 Zb. o Národnej banke Slovenska), teda orgán verejnej správy podľa § 4 písm. d) SSP, konala a rozhodovala o uložení sankcie za iný správny delikt v zmysle § 144 ods. 1 zákona č. 566/ 2001 Z. z.“
 
+**Postavenie banky pri ukladaní sankcie.** V rozsudku 7SžNSS/1/2023 (body 11 a 23) súd spojil právnu subjektivitu banky podľa odseku 2 s rozhodovaním na základe osobitného zákona podľa odseku 3. Pri sankcii za správny delikt banka vystupovala ako orgán verejnej správy. Súd preto postupoval v režime správneho trestania a aj nad rámec žalobných námietok skúmal dostatočnosť skutkových zistení. Rozhodnutie zrušil pre nesprávne právne posúdenie a nedostatočné zistenie skutkového stavu. Primeranosť sankcie už neposudzoval. (ECLI:SK:NSSSR:2024:1018201594.1)
+
 ### § 2
 
 **Znenie predpisu:**
